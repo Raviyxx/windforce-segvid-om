@@ -1,0 +1,9 @@
+{
+  "name": "WindForce O&M Lifetime Maintenance Log",
+  "short_name": "WindForce O&M",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "description": "Multi-Year Digital Annual Maintenance Record for Seguvanthivu & Vidathamunai (24 AE-59 Wind Turbines)"
+}
